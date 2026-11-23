@@ -6,6 +6,6 @@
     { "src": "/favicon-512.png?v=20261123", "sizes": "512x512", "type": "image/png" }
   ],
   "theme_color": "#011D51",
-  "background_color": "#FFFFFF",
+  "background_color": "#011D51",
   "display": "browser"
 }
