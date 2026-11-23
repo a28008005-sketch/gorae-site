@@ -179,6 +179,12 @@ export function page({ theme, title, description, body, depth = 0, active = 'blo
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="https://whalejinju.kr/blog/">
+<link rel="icon" href="/favicon.ico?v=20261123" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20261123">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=20261123">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=20261123">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261123">
+<link rel="manifest" href="/site.webmanifest?v=20261123">
 ${theme.fonts}
 <style>${theme.css}${BLOG_CSS}</style>
 </head>
