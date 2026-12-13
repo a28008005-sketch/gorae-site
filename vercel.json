@@ -26,6 +26,11 @@
       "source": "/nova",
       "destination": "https://a28008005-sketch.github.io/dailytest/nova/",
       "permanent": false
+    },
+    {
+      "source": "/speak",
+      "destination": "https://a28008005-sketch.github.io/dailytest/speak/install.html",
+      "permanent": false
     }
   ]
 }
